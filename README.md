@@ -1,6 +1,6 @@
 # YAAI — Desktop Prank (You Are An Idiot)
 
-A **100% harmless** desktop tribute to the classic 2002 *"You Are An Idiot"* meme, built from scratch in **Godot 4.8** by **Subject_Q0**.
+A **100% harmless** desktop tribute to the classic 2002 *"You Are An Idiot"* meme, built from scratch in **Godot 4.8** by **RubixDev**.
 
 > ⚠️ **Safe Joke Program:** This app does **not** touch any Windows files, registry keys, or personal data. It runs purely as transparent floating desktop windows.
 
